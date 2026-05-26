@@ -1,0 +1,27 @@
+model:
+  base_model: "gemma:2b"
+  fine_tuned_path: "./models/gemma_lora"
+
+training:
+  max_seq_length: 2048
+  batch_size: 2
+  learning_rate: 2e-4
+  num_epochs: 3
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+
+inference:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 256
+
+paths:
+  raw_data: "./data/raw"
+  jsonl_data: "./data/jsonl"
+  processed_data: "./data/processed"
+  checkpoints: "./models/checkpoints"
+
+logging:
+  level: "INFO"
+  log_dir: "./logs"

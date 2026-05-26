@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+pyyaml
+transformers
+accelerate
+peft
+datasets
+trl
+torch
+sentencepiece
+bitsandbytes
+scikit-learn
+pandas
+numpy
+streamlit
+python-dotenv
